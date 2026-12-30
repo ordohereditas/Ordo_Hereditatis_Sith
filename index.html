@@ -24,12 +24,58 @@ h1,h2,h3{font-family:Rajdhani,sans-serif;font-weight:600;line-height:1.08}.hero 
 .btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 22px;border:1px solid #8e252b;background:linear-gradient(135deg,#71151d,#300e13);color:#f0e8dd;font:11px Inter,sans-serif;letter-spacing:.15em;text-transform:uppercase;transition:.2s}.btn:hover{background:#9a2029;color:#fff;transform:translateY(-2px)}.btn.secondary{background:rgba(15,17,21,.75);border-color:var(--line);color:var(--gold2)}.btn.secondary:hover{background:#24272c}
 .hero-mark{position:absolute;right:11%;top:50%;transform:translateY(-50%);width:min(27vw,330px);aspect-ratio:1;border:1px solid rgba(169,139,104,.24);display:grid;place-items:center;z-index:1;opacity:.6;clip-path:polygon(50% 0,94% 24%,94% 76%,50% 100%,6% 76%,6% 24%)}.hero-mark:before,.hero-mark:after{content:"";position:absolute;border:1px solid rgba(169,139,104,.22);inset:12%;clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}.hero-mark:after{inset:27%;border-color:rgba(209,43,50,.42)}.hero-mark img{width:75%;height:75%;object-fit:contain;filter:drop-shadow(0 0 18px rgba(143,23,34,.5))}.hero-mark:before,
 .hero-mark:after{display:none}
-main{max-width:1240px;margin:auto;padding:0 28px}section.page{display:none;padding:78px 0 100px;min-height:70vh}section.page.active{display:block}@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}section.page.active{animation:fade .35s ease}
+main{max-width:1240px;margin:auto;padding:0 28px}
+.page{display:none}
+.page.active{display:block}
+section.page{padding:78px 0 100px;min-height:70vh}@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}section.page.active{animation:fade .35s ease}
 /* La déclaration et ses cinq raccourcis appartiennent exclusivement à l’accueil. */
 #home .home-only{display:block}
 #home:not(.active) .home-only{display:none}.section-head{max-width:780px;margin-bottom:42px}.eyebrow{font:10px Inter,sans-serif;letter-spacing:.25em;text-transform:uppercase;color:#c33a40}h2{font-size:clamp(34px,4vw,52px);color:#d0b18a;margin:10px 0 15px;letter-spacing:.055em;text-transform:uppercase}.lead{font-size:23px;color:#bcb6ac;line-height:1.55}.rule{height:1px;background:linear-gradient(90deg,var(--red2),transparent);margin:27px 0}
 .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.home-grid{grid-template-columns:repeat(3,1fr)}.card{background:linear-gradient(145deg,rgba(25,29,35,.96),rgba(13,16,20,.98));border:1px solid var(--line);padding:27px;box-shadow:var(--shadow);position:relative;overflow:hidden}.card:before{content:"";position:absolute;left:0;top:0;width:2px;height:55px;background:var(--red2)}.card .num{font:11px Inter;color:#b88d76;letter-spacing:.2em}.card h3{font-size:23px;color:var(--gold2);margin:13px 0 9px;text-transform:uppercase;letter-spacing:.06em}.card p{color:#bcb7ae;font-size:18px;margin:0}.card .open{display:inline-block;margin-top:18px;font:10px Inter;letter-spacing:.14em;text-transform:uppercase;color:#d0b18a;border-bottom:1px solid var(--red2);padding-bottom:4px;cursor:pointer}
-.quote{border-left:2px solid var(--red2);padding:18px 26px;margin:35px 0;background:rgba(120,15,25,.09);font-size:25px;font-style:italic;color:#d8c6b0}.prose{max-width:900px}.prose p{margin:0 0 22px;color:#c9c4ba}.prose h3{font-size:24px;color:var(--gold2);margin:38px 0 12px;text-transform:uppercase;letter-spacing:.055em}.chapter-nav{display:flex;gap:8px;flex-wrap:wrap;margin:28px 0}.chapter-nav button{border:1px solid var(--line);background:#12161b;color:#bcb6ac;padding:10px 14px;font:11px Rajdhani,sans-serif;font-weight:600;letter-spacing:.1em;text-transform:uppercase}.chapter-nav button.active,.chapter-nav button:hover{border-color:var(--red2);color:#f0d7c0;background:#281419}.chapter{max-width:930px;margin-top:25px;border-top:1px solid var(--line);padding-top:28px}.chapter-title{font:13px Inter;letter-spacing:.2em;color:#c58d78;text-transform:uppercase;margin-bottom:24px}.chapter-body h3{font-size:25px;color:#d0b18a;margin:38px 0 14px;padding-left:15px;border-left:2px solid var(--red2)}.chapter-body p{margin:0 0 20px;color:#cbc6bd}.notice{padding:18px 22px;border:1px solid rgba(209,43,50,.35);background:rgba(95,15,23,.1);color:#c6b9aa;font-size:17px}.timeline{border-left:1px solid var(--gold);margin:35px 0 0 9px;padding-left:28px}.event{position:relative;margin:0 0 32px}.event:before{content:"";position:absolute;left:-34px;top:8px;width:9px;height:9px;border-radius:50%;background:var(--red2);box-shadow:0 0 0 4px #17191d}.event h3{font-size:21px;color:var(--gold2);margin:0 0 5px}.event p{margin:0;color:#bcb6ac}footer{border-top:1px solid var(--line);background:#07080a;padding:36px 28px;text-align:center;color:#827d75;font:10px Inter;letter-spacing:.13em;text-transform:uppercase}.footer-mark{font:24px Rajdhani;color:var(--gold);margin-bottom:10px}
+.quote{border-left:2px solid var(--red2);padding:18px 26px;margin:35px 0;background:rgba(120,15,25,.09);font-size:25px;font-style:italic;color:#d8c6b0}.prose{max-width:900px}.prose p{margin:0 0 22px;color:#c9c4ba}.prose h3{font-size:24px;color:var(--gold2);margin:38px 0 12px;text-transform:uppercase;letter-spacing:.055em}.chapter-nav{display:flex;gap:8px;flex-wrap:wrap;margin:28px 0}.chapter-nav button{border:1px solid var(--line);background:#12161b;color:#bcb6ac;padding:10px 14px;font:11px Rajdhani,sans-serif;font-weight:600;letter-spacing:.1em;text-transform:uppercase}.chapter-nav button.active,.chapter-nav button:hover{border-color:var(--red2);color:#f0d7c0;background:#281419}.chapter{max-width:930px;margin-top:25px;border-top:1px solid var(--line);padding-top:28px}.chapter-title{font:13px Inter;letter-spacing:.2em;color:#c58d78;text-transform:uppercase;margin-bottom:24px}.chapter-body h3{font-size:25px;color:#d0b18a;margin:38px 0 14px;padding-left:15px;border-left:2px solid var(--red2)}.chapter-body p{margin:0 0 20px;color:#cbc6bd}.notice{padding:18px 22px;border:1px solid rgba(209,43,50,.35);background:rgba(95,15,23,.1);color:#c6b9aa;font-size:17px}.timeline{border-left:1px solid var(--gold);margin:35px 0 0 9px;padding-left:28px}.event{position:relative;margin:0 0 32px}.event:before{content:"";position:absolute;left:-34px;top:8px;width:9px;height:9px;border-radius:50%;background:var(--red2);box-shadow:0 0 0 4px #17191d}.event h3{font-size:21px;color:var(--gold2);margin:0 0 5px}.event p{margin:0;color:#bcb6ac}
+.deep-archives{
+  margin-top:80px;
+  padding:45px 25px;
+  border-top:1px solid var(--line);
+  text-align:center;
+}
+.deep-archives > p{
+  max-width:650px;
+  margin:15px auto 30px;
+  color:#bcb6ac;
+}
+.deep-access{
+  max-width:620px;
+  margin:auto;
+  padding:35px 25px;
+  background:linear-gradient(145deg,#191d23,#0d1014);
+  border:1px solid rgba(169,139,104,.3);
+  box-shadow:var(--shadow);
+}
+.deep-symbol{
+  color:var(--red2);
+  font-size:35px;
+  margin-bottom:10px;
+}
+.deep-access h3{
+  color:var(--gold2);
+  font-size:25px;
+  text-transform:uppercase;
+  letter-spacing:.08em;
+}
+.deep-access p{
+  color:#aaa49a;
+  font-size:16px;
+  margin:12px auto 25px;
+}
+.deep-warning{
+  margin-top:18px;
+  color:#a18a77;
+  font:10px Inter,sans-serif;
+  letter-spacing:.16em;
+  text-transform:uppercase;
+}
+footer{border-top:1px solid var(--line);background:#07080a;padding:36px 28px;text-align:center;color:#827d75;font:10px Inter;letter-spacing:.13em;text-transform:uppercase}.footer-mark{font:24px Rajdhani;color:var(--gold);margin-bottom:10px}
 @media(max-width:1050px){.home-grid{grid-template-columns:repeat(2,1fr)}}@media(max-width:800px){.home-grid{grid-template-columns:1fr}.navlinks{display:none;position:absolute;top:75px;left:0;right:0;background:#0b0d10;border-bottom:1px solid var(--line);padding:20px 28px;flex-direction:column;align-items:flex-start}.navlinks.show{display:flex}.menu{display:block}.hero{min-height:620px}.hero-mark{right:-13%;width:48vw;opacity:.3}.grid{grid-template-columns:1fr}.hero-inner{padding-top:75px}.lead{font-size:20px}}
 </style>
 </head>
@@ -103,7 +149,40 @@ main{max-width:1240px;margin:auto;padding:0 28px}section.page{display:none;paddi
 <section id="codex" class="page">
  <div class="section-head"><div class="eyebrow">Archives intérieures • Consultation réservée</div><h2>Le Codex de l'Héritage</h2><p class="lead">Fragments, chroniques et enseignements relatifs aux peuples Sith, à leurs empires, à leurs maîtres et aux doctrines qui ont façonné leur histoire. Les lacunes sont conservées comme telles : nul archiviste ne doit confondre hypothèse et vérité.</p></div>
  <div class="chapter-nav" id="chapterNav"><button class="active" onclick="selectChapter(1,this)">Chapitre I</button><button onclick="selectChapter(2,this)">Chapitre II</button><button onclick="selectChapter(3,this)">Chapitre III</button><button onclick="selectChapter(4,this)">Chapitre IV</button><button onclick="selectChapter(5,this)">Chapitre V</button><button onclick="selectChapter(6,this)">Chapitre VI</button><button onclick="selectChapter(7,this)">Chapitre VII</button><button onclick="selectChapter(8,this)">Chapitre VIII</button><button onclick="selectChapter(9,this)">Chapitre IX</button><button onclick="selectChapter(10,this)">Chapitre X</button></div>
- <div id="chapterContent" class="chapter"></div>
+
+<div id="chapterContent" class="chapter"></div>
+
+<!-- ACCÈS AUX ARCHIVES PROFONDES -->
+<div class="deep-archives">
+  <div class="eyebrow">Fonds confidentiels • Accès restreint</div>
+  <h2>Les Archives profondes</h2>
+
+  <p>
+    Certains savoirs ne peuvent être consultés par tous.
+    Les documents conservés dans ces archives sont réservés
+    aux Dépositaires autorisés de l'héritage.
+  </p>
+
+  <div class="deep-access">
+    <div class="deep-symbol">✧</div>
+    <h3>Sanctuaire des Dépositaires</h3>
+    <p>
+      L'accès est réservé au Primat, aux membres du Conclave
+      et aux Érudits autorisés.
+    </p>
+    <a
+      class="btn"
+      href="https://ordo-archives-profondes.mancinigianni2003.workers.dev/"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      <span>Accéder aux Archives profondes</span>
+    </a>
+    <div class="deep-warning">
+      Accès protégé par phrase secrète
+    </div>
+  </div>
+</div>
 </section>
 
 <section id="doctrine" class="page">
